@@ -154,7 +154,7 @@ Computer Science and Engineering Student
 
 Sathyabama Institute of Science and Technology
 
-- GitHub: https://github.com/satszzz
+- LinkedIn: https://www.linkedin.com/in/satheeswaran-b-31008733b/
 - Live Demo: https://satszzz-macbook.netlify.app
 
 ---
