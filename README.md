@@ -114,13 +114,6 @@ Build for production:
 ```bash
 npm run build
 ```
-
----
-
-## 📸 Preview
-
-Add your project screenshots here.
-
 Example:
 
 ```markdown
