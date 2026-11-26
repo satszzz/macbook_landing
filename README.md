@@ -8,7 +8,7 @@ A modern and responsive MacBook-inspired landing page built with React and Vite.
 
 ---
 
-## 📖 About The Project
+## 📖 About The Project,
 
 This project is a MacBook product landing page inspired by Apple's product showcase websites. It demonstrates modern frontend development practices using React, reusable components, responsive layouts, and multimedia integration.
 
